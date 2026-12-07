@@ -5,9 +5,9 @@ from public ATS feeds (Greenhouse, Lever, Ashby, Workable) and normalised to ann
 The same companies are re-read every week, so two snapshots can be compared instead of
 guessing whether a number moved.
 
-**Latest snapshot: 2026-11-30** — [snapshot-2026-11-30](https://github.com/sjdfi0wjvosdju9/job-salary-open-data/releases/tag/snapshot-2026-11-30) · 266 companies · 18,408 live postings · 8,136 with a published range (44%) · median $201,600
+**Latest snapshot: 2026-12-07** — [snapshot-2026-12-07](https://github.com/sjdfi0wjvosdju9/job-salary-open-data/releases/tag/snapshot-2026-12-07) · 266 companies · 18,369 live postings · 8,098 with a published range (44%) · median $201,600
 
-p25 $150,000 / p75 $256,400 · CC BY 4.0 · regenerated weekly, no login anywhere.
+p25 $150,000 / p75 $256,500 · CC BY 4.0 · regenerated weekly, no login anywhere.
 
 - **[The dataset and the method](https://sjdfi0wjvosdju9.github.io/salary-data.html)** — distributions, per-board
   publication rates, per-company medians, every number dated
